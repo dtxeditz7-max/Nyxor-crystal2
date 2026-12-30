@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalpractice",
+  "version": "1.0.0",
+  "name": "Crystal Practice",
+  "description": "Crystal PvP practice for your own world: fast crystals, auto-charged anchors, easy D-tap and fast offhand totem.",
+  "icon": "assets/crystalpractice/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.crystalpractice.PracticeMod"],
+    "client": ["com.crystalpractice.PracticeClient"]
+  },
+  "mixins": ["crystalpractice.mixins.json"],
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.4", "fabric-api": "*", "java": ">=21" }
+}
